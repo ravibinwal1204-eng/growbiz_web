@@ -227,3 +227,15 @@ contacts.
 The production frontend build has passed, and the configured MongoDB URI has
 passed a read-only connectivity ping. A test contact was not written during
 that check.
+
+## Live website and screenshots
+
+Visit the live GrowBiz website: [https://growbiz-web.vercel.app](https://growbiz-web.vercel.app).
+
+### Homepage
+
+![GrowBiz homepage](./screenshots/growbiz-home.png)
+
+### Services
+
+![GrowBiz services](./screenshots/growbiz-services.png)
