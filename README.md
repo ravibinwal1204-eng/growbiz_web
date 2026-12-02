@@ -36,6 +36,11 @@ growbiz/
 │   ├── App.jsx                # Composes the page sections
 │   ├── index.css              # Global and responsive styles
 │   └── main.jsx               # React application entry point
+├── screenshots/
+│   ├── growbiz-home.png
+│   ├── growbiz-services.png
+│   ├── growbiz-contact-redacted.png
+│   └── mongodb-contacts-redacted.png
 ├── .env.local                 # Local secrets; ignored by Git
 ├── .gitignore                 # Excludes secrets and generated files
 ├── index.html                 # Vite HTML entry point and page metadata
@@ -239,3 +244,11 @@ Visit the live GrowBiz website: [https://growbiz-web.vercel.app](https://growbiz
 ### Services
 
 ![GrowBiz services](./screenshots/growbiz-services.png)
+
+### Contact form (personal entries redacted)
+
+![GrowBiz contact form with personal entries redacted](./screenshots/growbiz-contact-redacted.png)
+
+### MongoDB storage (contact records redacted)
+
+![MongoDB contacts collection with record contents redacted](./screenshots/mongodb-contacts-redacted.png)
